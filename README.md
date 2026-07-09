@@ -42,13 +42,13 @@ cd age-calculator-java
 ### 2️⃣ Compile the Program
 
 ```bash
-javac a.java
+javac main.java
 ```
 
 ### 3️⃣ Run the Program
 
 ```bash
-java a
+java main
 ```
 
 ---
